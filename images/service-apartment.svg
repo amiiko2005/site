@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img">
+  <defs>
+    <linearGradient id="bg-apt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFEFEF"/>
+      <stop offset="55%" stop-color="#FAFAFA"/>
+      <stop offset="100%" stop-color="#FFF8D6"/>
+    </linearGradient>
+    <linearGradient id="sky-apt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFF8D6"/>
+      <stop offset="100%" stop-color="#EFEFEF"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg-apt)"/>
+  
+  <line x1="0" y1="320" x2="640" y2="320" stroke="#2b2b2b" stroke-width="2" opacity="0.12"/>
+  <rect x="40" y="80" width="200" height="140" rx="8" fill="#FFFFFF" stroke="#2b2b2b" stroke-width="2"/>
+  <rect x="56" y="100" width="60" height="8" rx="2" fill="#FFCC00"/>
+  <rect x="56" y="118" width="168" height="90" rx="6" fill="#FFF3B0" stroke="#2b2b2b" stroke-width="1.5"/>
+  
+  <g transform="translate(300,210) scale(1.15)">
+    <circle cx="20" cy="12" r="10" fill="#2b2b2b"/>
+    <rect x="10" y="22" width="20" height="28" rx="6" fill="#2b2b2b"/>
+    <rect x="6" y="26" width="10" height="22" rx="4" fill="#FFCC00"/>
+    <rect x="24" y="26" width="10" height="22" rx="4" fill="#FFCC00"/>
+    <rect x="28" y="18" width="26" height="8" rx="3" fill="#2b2b2b" transform="rotate(-15 28 22)"/>
+    <rect x="38" y="8" width="22" height="14" rx="3" fill="#FFF3B0" stroke="#2b2b2b" stroke-width="1.5"/>
+  </g>
+  
+  <rect x="420" y="250" width="52" height="44" rx="4" fill="#E8E8E8" stroke="#2b2b2b" stroke-width="2"/>
+  <line x1="428" y1="272" x2="464" y2="272" stroke="#2b2b2b" stroke-width="1.5" opacity="0.25"/>
+  <line x1="446" y1="258" x2="446" y2="286" stroke="#2b2b2b" stroke-width="1.5" opacity="0.25"/>
+  
+  <rect x="460" y="270" width="44" height="38" rx="4" fill="#FFF3B0" stroke="#2b2b2b" stroke-width="2"/>
+  <line x1="468" y1="289" x2="496" y2="289" stroke="#2b2b2b" stroke-width="1.5" opacity="0.25"/>
+  <line x1="482" y1="278" x2="482" y2="300" stroke="#2b2b2b" stroke-width="1.5" opacity="0.25"/>
+  
+  <rect x="390" y="280" width="40" height="36" rx="4" fill="#E8E8E8" stroke="#2b2b2b" stroke-width="2"/>
+  <line x1="398" y1="298" x2="422" y2="298" stroke="#2b2b2b" stroke-width="1.5" opacity="0.25"/>
+  <line x1="410" y1="288" x2="410" y2="308" stroke="#2b2b2b" stroke-width="1.5" opacity="0.25"/>
+  
+  <circle cx="560" cy="60" r="36" fill="#FFCC00" opacity="0.55"/>
+  <circle cx="560" cy="60" r="26" fill="#FFF3B0" opacity="0.7"/>
+
+</svg>

@@ -1,0 +1,741 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#2b2b2b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta http-equiv="X-Content-Type-Options" content="nosniff">
+  <meta http-equiv="X-Frame-Options" content="SAMEORIGIN">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: blob:; connect-src 'self'; frame-ancestors 'self'; base-uri 'self'; form-action 'self'">
+  <meta name="description" content="Переезды под ключ — грузовое такси, квартирные и офисные переезды. Берём всё на себя: упаковка, погрузка, перевозка, сборка мебели.">
+  <title>Переезды под ключ — грузовое такси</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="nav-backdrop" id="navBackdrop" aria-hidden="true"></div>
+
+  <main>
+    <section class="hero hero--template hero--photo">
+      <header class="header" id="header">
+        <div class="container header__inner">
+          <div class="header__left">
+            <a href="#" class="logo" id="logo">
+              <svg class="logo__house" width="36" height="32" viewBox="0 0 36 32" fill="none" aria-hidden="true">
+                <path d="M18 2L34 16V30H4V16L18 2Z" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/>
+                <rect x="14" y="8" width="8" height="7" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M14 11.5h8M18 8v7" stroke="currentColor" stroke-width="1"/>
+              </svg>
+              <span class="logo__text">
+                <span class="logo__line logo__line--dark">Переезд</span>
+                <span class="logo__line logo__line--yellow">под ключ</span>
+              </span>
+            </a>
+          </div>
+
+          <div class="header__center">
+            <nav class="nav" id="nav">
+              <a href="#services" class="nav__link" data-section="services">Услуги</a>
+              <a href="#fleet" class="nav__link" data-section="fleet">Автопарк</a>
+              <a href="#how" class="nav__link" data-section="how">Процесс</a>
+              <a href="#faq" class="nav__link" data-section="faq">Цены</a>
+              <a href="#reviews" class="nav__link" data-section="reviews">Отзывы</a>
+              <a href="#contact" class="nav__link" data-section="contact">Контакты</a>
+              <div class="nav__mobile-extra">
+                <a href="tel:+79233618099" class="nav__mobile-phone">+7 (923) 361-80-99</a>
+                <div class="nav__mobile-social">
+                  <a href="#" data-messenger-open="telegram" class="nav__mobile-social-btn nav__mobile-social-btn--tg" aria-label="Telegram">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                  </a>
+                  <a href="#" data-messenger-open="max" class="nav__mobile-social-btn nav__mobile-social-btn--max" aria-label="MAX">
+                    <span>MAX</span>
+                  </a>
+                </div>
+              </div>
+            </nav>
+          </div>
+
+          <div class="header__right">
+            <div class="header__social">
+              <a href="#" data-messenger-open="telegram" class="header__social-btn header__social-btn--tg" target="_blank" rel="noopener noreferrer" aria-label="Telegram" title="Telegram">
+                <svg class="header__social-icon header__social-icon--tg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+              </a>
+              <a href="#" data-messenger-open="max" class="header__social-btn header__social-btn--max" target="_blank" rel="noopener noreferrer" aria-label="MAX" title="MAX">
+                <span>MAX</span>
+              </a>
+            </div>
+            <a href="tel:+79233618099" class="header__phone">
+              <svg class="header__phone-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v3a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+              +7 (923) 361-80-99
+            </a>
+            <a href="tel:+79233618099" class="btn btn--primary header__cta">Позвонить</a>
+            <a href="tel:+79233618099" class="header__call-mobile" aria-label="Позвонить">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 4h3l2 5-2.5 1.5a11 11 0 0 0 5 5L14 13l5 2v3a2 2 0 0 1-2 2A15 15 0 0 1 3 6a2 2 0 0 1 2-2z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+              </svg>
+            </a>
+            <button class="burger" id="burger" aria-label="Меню"><span></span><span></span></button>
+          </div>
+        </div>
+      </header>
+
+      <div class="hero__bg" aria-hidden="true">
+        <img
+          class="hero__bg-img"
+          src="images/hero-bg.jpg"
+          srcset="images/hero-bg-1280.jpg 1280w, images/hero-bg.jpg 2560w"
+          sizes="100vw"
+          alt=""
+          width="2560"
+          height="1708"
+          fetchpriority="high"
+          decoding="async"
+        >
+        <div class="hero__bg-overlay"></div>
+      </div>
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <h1 class="hero__title">
+            <span class="hero__title-dark">ГРУЗОВОЕ ТАКСИ</span>
+            <span class="hero__title-yellow">В КРАСНОЯРСКЕ</span>
+          </h1>
+          <p class="hero__subtitle">Вам останется только повернуть ключ в замке</p>
+
+          <ul class="hero__features hero__features--bar">
+            <li>
+              <span class="hero__feature-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><rect x="1" y="6" width="15" height="10" rx="1" stroke="currentColor" stroke-width="1.5"/><path d="M16 10h4l2 3v3h-6v-6z" stroke="currentColor" stroke-width="1.5"/><circle cx="6" cy="17" r="2" stroke="currentColor" stroke-width="1.5"/><circle cx="18" cy="17" r="2" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span>Быстро<br>и аккуратно</span>
+            </li>
+            <li>
+              <span class="hero__feature-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><circle cx="8" cy="7" r="2.5" stroke="currentColor" stroke-width="1.5"/><circle cx="16" cy="7" r="2.5" stroke="currentColor" stroke-width="1.5"/><path d="M5 20v-2a4 4 0 0 1 4-4h1M15 14h1a4 4 0 0 1 4 4v2" stroke="currentColor" stroke-width="1.5"/><rect x="9" y="11" width="6" height="5" rx="1" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span>Опытные<br>грузчики</span>
+            </li>
+            <li>
+              <span class="hero__feature-icon">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none"><path d="M4 8l8-4 8 4v10l-8 4-8-4V8z" stroke="currentColor" stroke-width="1.5"/><path d="M12 4v18M4 8l8 4 8-4" stroke="currentColor" stroke-width="1.5"/></svg>
+              </span>
+              <span>Упаковка<br>и разборка</span>
+            </li>
+          </ul>
+
+          <div class="hero__actions">
+            <a href="tel:+79233618099" class="btn btn--primary btn--lg">Позвонить</a>
+            <div class="hero__messengers">
+              <button type="button" class="hero__messengers-trigger" id="heroMessengersBtn" aria-expanded="false" aria-controls="heroMessengersMenu" aria-haspopup="true">
+                Написать в мессенджер
+              </button>
+              <div class="hero__messengers-menu" id="heroMessengersMenu" hidden>
+                <a href="#" data-messenger-open="telegram" class="hero__messengers-link" target="_blank" rel="noopener noreferrer">
+                  <span class="header__social-btn header__social-btn--tg" aria-hidden="true">
+                    <svg class="header__social-icon header__social-icon--tg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"/></svg>
+                  </span>
+                  Telegram
+                </a>
+                <a href="#" data-messenger-open="max" class="hero__messengers-link" target="_blank" rel="noopener noreferrer">
+                  <span class="header__social-btn header__social-btn--max" aria-hidden="true">
+                    <span>MAX</span>
+                  </span>
+                  MAX
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="hero-extra">
+      <div class="container hero-extra__inner">
+        <div class="stress-meter">
+          <div class="stress-meter__top">
+            <span class="stress-meter__label">Насколько вы нервничаете перед переездом?</span>
+            <span class="stress-meter__emoji" id="stressEmoji">😰</span>
+          </div>
+          <input type="range" class="stress-meter__slider" id="stressSlider" min="0" max="100" value="75">
+          <p class="stress-meter__text" id="stressText">Не переживайте — мы заберём весь стресс на себя!</p>
+        </div>
+        <div class="hero__stats">
+          <div class="stat">
+            <span class="stat__num" data-count="500">0</span><span class="stat__suffix">+</span>
+            <span class="stat__label">переездов</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num" data-count="4.9" data-decimal="1">0</span>
+            <span class="stat__label">рейтинг</span>
+          </div>
+          <div class="stat">
+            <span class="stat__num">8</span><span class="stat__suffix"> лет</span>
+            <span class="stat__label">на рынке</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__truck" id="marqueeTruck" aria-hidden="true">
+        <svg class="marquee__truck-svg" width="34" height="26" viewBox="0 0 34 26" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect x="10" y="4" width="20" height="13" rx="1.5" fill="#E07A1A"/>
+          <path d="M10 7H4.5L2 11.5V17H10V7Z" fill="#F59E0B"/>
+          <path d="M2 11.5H6.5L8.5 7H10" stroke="#C2410C" stroke-width="0.8" stroke-linejoin="round"/>
+          <rect x="3.5" y="8.5" width="4.5" height="4" rx="0.6" fill="#87CEEB" opacity="0.85"/>
+          <circle cx="8" cy="19.5" r="3.2" fill="#2B2B2B"/>
+          <circle cx="8" cy="19.5" r="1.4" fill="#888"/>
+          <circle cx="24" cy="19.5" r="3.2" fill="#2B2B2B"/>
+          <circle cx="24" cy="19.5" r="1.4" fill="#888"/>
+          <rect x="12" y="6.5" width="16" height="1.2" rx="0.6" fill="#FFCC00" opacity="0.55"/>
+        </svg>
+      </div>
+      <div class="marquee__track">
+        <span>Квартирный переезд</span><span>·</span>
+        <span>Офисный переезд</span><span>·</span>
+        <span>Грузовое такси</span><span>·</span>
+        <span>Упаковка</span><span>·</span>
+        <span>Такелаж</span><span>·</span>
+        <span>Грузчики</span><span>·</span>
+        <span>Вывоз строительного мусора</span><span>·</span>
+        <span>Красноярск</span><span>·</span>
+        <span>Квартирный переезд</span><span>·</span>
+        <span>Офисный переезд</span><span>·</span>
+        <span>Грузовое такси</span><span>·</span>
+        <span>Упаковка</span><span>·</span>
+        <span>Такелаж</span><span>·</span>
+        <span>Грузчики</span><span>·</span>
+        <span>Вывоз строительного мусора</span><span>·</span>
+        <span>Красноярск</span><span>·</span>
+      </div>
+    </div>
+
+    <section class="trust">
+      <div class="container trust__grid">
+        <article class="trust-card reveal">
+          <div class="trust-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 15l-3.5 2 1-4-3-2.6h4L12 6l1.5 4.4h4l-3 2.6 1 4L12 15z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Профессионализм</h3>
+          <p>Опытная бригада, аккуратная работа с мебелью и хрупкими вещами</p>
+        </article>
+        <article class="trust-card reveal">
+          <div class="trust-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/><path d="M12 6v6l4 2" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>Пунктуальность</h3>
+          <p>Приезжаем вовремя — машина и грузчики ждут в назначенный час</p>
+        </article>
+        <article class="trust-card reveal">
+          <div class="trust-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M4 6h16M4 12h10M4 18h16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><circle cx="18" cy="12" r="3" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Чёткость</h3>
+          <p>Заранее согласуем сроки, объём, маршрут и условия — без недопониманий</p>
+        </article>
+        <article class="trust-card reveal">
+          <div class="trust-card__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5"/></svg>
+          </div>
+          <h3>Правильность</h3>
+          <p>Делаем так, как договорились — каждый этап переезда под контролем</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="services">
+      <div class="container">
+        <div class="services-layout">
+          <div class="section__head section__head--services reveal">
+            <h2 class="section__services-title">Услуги</h2>
+            <span class="section__services-line" aria-hidden="true"></span>
+            <p class="section__services-desc">Решаем любые задачи по переезду, бережно и в срок</p>
+          </div>
+          <div class="services-slider">
+            <button type="button" class="services-slider__btn services-slider__btn--prev" id="servicesPrev" aria-label="Предыдущие услуги">‹</button>
+            <div class="services-slider__track" id="servicesTrack">
+              <div class="services-slider__page">
+          <a href="#contact" class="services-photo-card reveal">
+            <div class="services-photo-card__media">
+              <img src="images/service-apartment.jpg" alt="Квартирный переезд" loading="lazy" class="site-photo">
+              <div class="img-placeholder img-placeholder--service-card"><span class="img-placeholder__mark">?</span></div>
+            </div>
+            <div class="services-photo-card__shade"></div>
+            <h3 class="services-photo-card__title">Квартирный<br>переезд</h3>
+            <span class="services-photo-card__arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#contact" class="services-photo-card reveal">
+            <div class="services-photo-card__media">
+              <img src="images/service-office.jpg" alt="Офисный переезд" loading="lazy" class="site-photo">
+              <div class="img-placeholder img-placeholder--service-card"><span class="img-placeholder__mark">?</span></div>
+            </div>
+            <div class="services-photo-card__shade"></div>
+            <h3 class="services-photo-card__title">Офисный<br>переезд</h3>
+            <span class="services-photo-card__arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#contact" class="services-photo-card reveal">
+            <div class="services-photo-card__media">
+              <img src="images/service-cottage.jpg" alt="Дача и коттедж" loading="lazy" class="site-photo site-photo--cottage">
+              <div class="img-placeholder img-placeholder--service-card"><span class="img-placeholder__mark">?</span></div>
+            </div>
+            <div class="services-photo-card__shade"></div>
+            <h3 class="services-photo-card__title">Дача<br>и коттедж</h3>
+            <span class="services-photo-card__arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#contact" class="services-photo-card reveal">
+            <div class="services-photo-card__media">
+              <img src="images/service-intercity.jpg" alt="Межгород" loading="lazy" class="site-photo">
+              <div class="img-placeholder img-placeholder--service-card"><span class="img-placeholder__mark">?</span></div>
+            </div>
+            <div class="services-photo-card__shade"></div>
+            <h3 class="services-photo-card__title">Межгород</h3>
+            <span class="services-photo-card__arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#contact" class="services-photo-card reveal">
+            <div class="services-photo-card__media">
+              <img src="images/service-waste.jpg" alt="Вывоз строительного мусора" loading="lazy" class="site-photo">
+              <div class="img-placeholder img-placeholder--service-card"><span class="img-placeholder__mark">?</span></div>
+            </div>
+            <div class="services-photo-card__shade"></div>
+            <h3 class="services-photo-card__title">Вывоз<br>строительного мусора</h3>
+            <span class="services-photo-card__arrow" aria-hidden="true">→</span>
+          </a>
+              </div>
+              <div class="services-slider__page">
+          <a href="#contact" class="services-photo-card reveal">
+            <div class="services-photo-card__media">
+              <img src="images/service-loaders.jpg" alt="Грузчики" loading="lazy" class="site-photo site-photo--loaders">
+              <div class="img-placeholder img-placeholder--service-card"><span class="img-placeholder__mark">?</span></div>
+            </div>
+            <div class="services-photo-card__shade"></div>
+            <h3 class="services-photo-card__title">Грузчики</h3>
+            <span class="services-photo-card__arrow" aria-hidden="true">→</span>
+          </a>
+          <a href="#contact" class="services-photo-card reveal">
+            <div class="services-photo-card__media">
+              <img src="images/service-labor.jpg" alt="Разнорабочие" loading="lazy" class="site-photo site-photo--labor">
+              <div class="img-placeholder img-placeholder--service-card"><span class="img-placeholder__mark">?</span></div>
+            </div>
+            <div class="services-photo-card__shade"></div>
+            <h3 class="services-photo-card__title">Разнорабочие</h3>
+            <span class="services-photo-card__arrow" aria-hidden="true">→</span>
+          </a>
+              </div>
+            </div>
+            <button type="button" class="services-slider__btn services-slider__btn--next" id="servicesNext" aria-label="Следующие услуги">›</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--fleet" id="fleet">
+      <div class="container">
+        <div class="section__head section__head--fleet reveal">
+          <h2 class="section__fleet-title">Автопарк</h2>
+          <span class="section__fleet-line" aria-hidden="true"></span>
+          <p class="section__fleet-desc">Машина под любой груз</p>
+        </div>
+        <div class="fleet-showcase reveal" id="fleetShowcase">
+          <div class="fleet-showcase__thumbs" role="tablist" aria-label="Автопарк">
+            <button type="button" class="fleet-showcase__thumb is-active" role="tab" aria-selected="true" data-fleet-index="0">
+              <span class="fleet-showcase__thumb-media">
+                <img src="images/fleet-gazel-15t.jpg" alt="" loading="lazy" class="site-photo">
+                <span class="img-placeholder img-placeholder--fleet-thumb"><span class="img-placeholder__mark">?</span></span>
+              </span>
+              <span class="fleet-showcase__thumb-label">Газель 1,5 т</span>
+            </button>
+            <button type="button" class="fleet-showcase__thumb" role="tab" aria-selected="false" data-fleet-index="1">
+              <span class="fleet-showcase__thumb-media">
+                <img src="images/fleet-gazel-3t.jpg" alt="" loading="lazy" class="site-photo">
+                <span class="img-placeholder img-placeholder--fleet-thumb"><span class="img-placeholder__mark">?</span></span>
+              </span>
+              <span class="fleet-showcase__thumb-label">3 тонны</span>
+            </button>
+            <button type="button" class="fleet-showcase__thumb" role="tab" aria-selected="false" data-fleet-index="2">
+              <span class="fleet-showcase__thumb-media">
+                <img src="images/fleet-gazel-5t.jpg" alt="" loading="lazy" class="site-photo">
+                <span class="img-placeholder img-placeholder--fleet-thumb"><span class="img-placeholder__mark">?</span></span>
+              </span>
+              <span class="fleet-showcase__thumb-label">5 тонн</span>
+            </button>
+          </div>
+          <div class="fleet-showcase__info">
+            <div class="fleet-showcase__info-head">
+              <span class="fleet-showcase__badge" id="fleetBadge" hidden></span>
+              <h3 class="fleet-showcase__title" id="fleetTitle">Газель 1,5 тонны</h3>
+              <p class="fleet-showcase__desc" id="fleetDesc">Студия, однушка, небольшие перевозки по городу и краю</p>
+            </div>
+            <ul class="fleet-showcase__specs" id="fleetSpecs">
+              <li><span>Длина</span><strong>3 м</strong></li>
+              <li><span>Ширина</span><strong>1,95 м</strong></li>
+              <li><span>Высота</span><strong>1,6 м</strong></li>
+            </ul>
+            <a href="#contact" class="btn btn--primary">Заказать машину</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--process" id="how">
+      <div class="container">
+        <div class="section__head section__head--process reveal">
+          <h2 class="section__process-title">Процесс</h2>
+          <span class="section__process-line" aria-hidden="true"></span>
+          <p class="section__process-desc">Как происходит перевозка</p>
+        </div>
+        <div class="process-steps">
+          <article class="process-step reveal">
+            <h3 class="process-step__title">Заявка</h3>
+            <p class="process-step__text">Звоните — уточняем адреса, объём и сроки бесплатно.</p>
+          </article>
+          <article class="process-step reveal">
+            <h3 class="process-step__title">Согласование</h3>
+            <p class="process-step__text">Уточняем детали, маршрут и время — всё фиксируем до выезда.</p>
+          </article>
+          <article class="process-step reveal">
+            <h3 class="process-step__title">Оценка на месте</h3>
+            <p class="process-step__text">Приезжаем, смотрим объём работ и согласовываем финальные условия на месте.</p>
+          </article>
+          <article class="process-step reveal">
+            <h3 class="process-step__title">Готово</h3>
+            <p class="process-step__text">Перевозим, заносим, собираем мебель. Вы принимаете — и отдыхаете.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--gallery" id="gallery">
+      <div class="container">
+        <div class="section__head section__head--gallery reveal">
+          <h2 class="section__gallery-title">Фотогалерея</h2>
+          <span class="section__gallery-line" aria-hidden="true"></span>
+          <p class="section__gallery-desc">Наша работа</p>
+        </div>
+        <div class="gallery-slider">
+          <button type="button" class="gallery-slider__btn gallery-slider__btn--prev" id="galleryPrev" aria-label="Предыдущие фото">‹</button>
+          <div class="gallery-slider__track" id="galleryTrack">
+          <div class="gallery-row__item reveal gallery__item" data-index="0">
+            <img src="images/gallery-1.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="1">
+            <img src="images/gallery-2.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="2">
+            <img src="images/gallery-3.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="3">
+            <img src="images/gallery-4.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="4">
+            <img src="images/gallery-5.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="5">
+            <img src="images/gallery-6.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="6">
+            <img src="images/gallery-7.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="7">
+            <img src="images/gallery-8.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="8">
+            <img src="images/gallery-9.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="9">
+            <img src="images/gallery-10.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="10">
+            <img src="images/gallery-11.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="11">
+            <img src="images/gallery-12.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          <div class="gallery-row__item reveal gallery__item" data-index="12">
+            <img src="images/gallery-13.jpg" alt="Наша работа" class="gallery-row__img site-photo" loading="lazy">
+            <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+          </div>
+          </div>
+          <button type="button" class="gallery-slider__btn gallery-slider__btn--next" id="galleryNext" aria-label="Следующие фото">›</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--dark" id="reviews">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="section__label section__label--light">Отзывы</span>
+          <h2 class="section__title section__title--light">Отзывы <em class="section__em-yellow">клиентов</em></h2>
+          <div class="reviews__rating">
+            <span class="reviews__score">4.9</span>
+            <div>
+              <div class="reviews__stars">★★★★★</div>
+              <span>127 отзывов на Яндекс и Google</span>
+            </div>
+          </div>
+        </div>
+        <div class="reviews-layout">
+          <div class="reviews-layout__main">
+            <div class="reviews-slider">
+              <button class="reviews-slider__btn reviews-slider__btn--prev" id="reviewsPrev" aria-label="Назад">‹</button>
+              <div class="reviews-slider__track" id="reviewsTrack">
+                <article class="review-card">
+                  <div class="review-card__quote">"</div>
+                  <p class="review-card__text">Переезжали из двушки в трёшку за один день. Ребята приехали вовремя, всё упаковали сами, ничего не поцарапали. Всё прошло так, как договорились.</p>
+                  <div class="review-card__author">
+                    <div class="review-card__avatar">
+                      <span class="review-card__avatar-fallback">А</span>
+                    </div>
+                    <div><strong>Анна М.</strong><span>Квартирный переезд · март 2026</span></div>
+                  </div>
+                </article>
+                <article class="review-card">
+                  <div class="review-card__quote">"</div>
+                  <p class="review-card__text">Перевозили офис на 15 человек за выходные. Работали ночью, в понедельник все сели за столы. Организация на высшем уровне.</p>
+                  <div class="review-card__author">
+                    <div class="review-card__avatar">
+                      <span class="review-card__avatar-fallback">Д</span>
+                    </div>
+                    <div><strong>Дмитрий К.</strong><span>Офисный переезд · февраль 2026</span></div>
+                  </div>
+                </article>
+                <article class="review-card">
+                  <div class="review-card__quote">"</div>
+                  <p class="review-card__text">Заказывали грузовое такси для доставки мебели из IKEA. Приехали быстро, помогли занести на 5 этаж без лифта.</p>
+                  <div class="review-card__author">
+                    <div class="review-card__avatar">
+                      <span class="review-card__avatar-fallback">Е</span>
+                    </div>
+                    <div><strong>Елена С.</strong><span>Грузовое такси · январь 2026</span></div>
+                  </div>
+                </article>
+                <article class="review-card">
+                  <div class="review-card__quote">"</div>
+                  <p class="review-card__text">Третий раз обращаемся — каждый раз всё чётко. Рекомендую тем, кто не хочет нервничать при переезде.</p>
+                  <div class="review-card__author">
+                    <div class="review-card__avatar">
+                      <span class="review-card__avatar-fallback">И</span>
+                    </div>
+                    <div><strong>Игорь В.</strong><span>Квартирный переезд · декабрь 2025</span></div>
+                  </div>
+                </article>
+              </div>
+              <button class="reviews-slider__btn reviews-slider__btn--next" id="reviewsNext" aria-label="Вперёд">›</button>
+            </div>
+            <div class="reviews-slider__dots" id="reviewsDots"></div>
+          </div>
+        </div>
+
+        <div class="review-form-wrap reveal">
+          <form class="review-form" id="reviewForm" data-protected-form novalidate>
+            <h3 class="review-form__title">Оставить отзыв</h3>
+            <div class="form-honeypot" aria-hidden="true">
+              <label for="reviewWebsite">Ваш сайт</label>
+              <input type="text" id="reviewWebsite" name="website" data-honeypot tabindex="-1" autocomplete="off" inputmode="none">
+            </div>
+            <div class="form-group">
+              <label>Оценка <span class="review-form__required">*</span></label>
+              <div class="review-form__stars" id="reviewStars" role="group" aria-label="Оценка от 1 до 5 звёзд">
+                <input type="hidden" name="rating" id="reviewRating" value="" required>
+                <button type="button" class="review-form__star" data-value="1" aria-label="1 звезда">★</button>
+                <button type="button" class="review-form__star" data-value="2" aria-label="2 звезды">★</button>
+                <button type="button" class="review-form__star" data-value="3" aria-label="3 звезды">★</button>
+                <button type="button" class="review-form__star" data-value="4" aria-label="4 звезды">★</button>
+                <button type="button" class="review-form__star" data-value="5" aria-label="5 звёзд">★</button>
+              </div>
+              <p class="review-form__stars-hint" id="reviewStarsHint">Выберите оценку — обязательное поле</p>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="reviewName">Имя <span class="review-form__required">*</span></label>
+                <input type="text" id="reviewName" name="name" placeholder="Как к вам обращаться" required maxlength="60">
+              </div>
+              <div class="form-group">
+                <label for="reviewService">Услуга</label>
+                <input type="text" id="reviewService" name="service" placeholder="Например: квартирный переезд" maxlength="80">
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="reviewText">Отзыв <span class="review-form__required">*</span></label>
+              <textarea id="reviewText" name="text" rows="4" placeholder="Расскажите, как прошла перевозка" required maxlength="600"></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--lg">Отправить отзыв</button>
+            <p class="review-form__message" id="reviewFormMessage" hidden></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="faq-grid">
+          <div class="faq-grid__head reveal">
+            <span class="section__label">FAQ</span>
+            <h2 class="section__title">Частые<br>вопросы</h2>
+            <p class="section__desc">Не нашли ответ? Позвоните — проконсультируем бесплатно.</p>
+            <a href="tel:+79233618099" class="btn btn--outline">+7 (923) 361-80-99</a>
+          </div>
+          <div class="faq reveal">
+            <details class="faq__item"><summary>Как заказать перевозку?</summary><p>Позвоните — уточним адреса, объём и удобное время. Приезжаем, оцениваем работу на месте и согласовываем детали до выезда.</p></details>
+            <details class="faq__item"><summary>Когда станут известны стоимость и сроки?</summary><p>После приезда и оценки объёма на месте. Все условия фиксируем до начала перевозки — заранее по телефону только ориентировочно.</p></details>
+            <details class="faq__item"><summary>Сколько длится перевозка?</summary><p>Зависит от объёма, маршрута и этажности. Точные сроки называем после оценки на месте, когда видим весь груз.</p></details>
+            <details class="faq__item"><summary>Работаете в выходные?</summary><p>Да, работаем круглосуточно — 24/7, без выходных и праздников. Заявку можно оставить в любое время.</p></details>
+            <details class="faq__item"><summary>Можно заказать только машину без грузчиков?</summary><p>Да, доступно грузовое такси. Сколько людей нужно для погрузки — подскажем после уточнения объёма груза.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact">
+      <div class="container">
+        <div class="contact">
+          <div class="contact__info reveal">
+            <div class="section__head section__head--contact">
+              <h2 class="section__process-title">Контакты</h2>
+              <span class="section__process-line" aria-hidden="true"></span>
+              <p class="section__process-desc">Свяжитесь с нами</p>
+            </div>
+            <div class="contact__cards">
+              <a href="tel:+79233618099" class="contact-card">
+                <span class="contact-card__label">Телефон</span>
+                <strong>+7 (923) 361-80-99</strong>
+              </a>
+              <a href="#" data-messenger-open="telegram" class="contact-card contact-card--mess" target="_blank" rel="noopener noreferrer">
+                <span class="contact-card__label">Telegram</span>
+                <strong>Написать в Telegram</strong>
+              </a>
+              <a href="#" data-messenger-open="max" class="contact-card contact-card--mess" target="_blank" rel="noopener noreferrer">
+                <span class="contact-card__label">MAX</span>
+                <strong>Написать в MAX</strong>
+              </a>
+              <div class="contact-card">
+                <span class="contact-card__label">Режим</span>
+                <strong>Круглосуточно · 24/7</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a href="#" class="logo logo--footer">
+            <svg class="logo__house" width="32" height="28" viewBox="0 0 36 32" fill="none"><path d="M18 2L34 16V30H4V16L18 2Z" stroke="currentColor" stroke-width="2.2"/><rect x="14" y="8" width="8" height="7" stroke="currentColor" stroke-width="1.5"/><path d="M14 11.5h8M18 8v7" stroke="currentColor" stroke-width="1"/></svg>
+            <span class="logo__text"><span class="logo__line logo__line--dark">Переезд</span><span class="logo__line logo__line--yellow">под ключ</span></span>
+          </a>
+          <p>Грузовое такси и переезды под ключ в Красноярске и крае. Работаем с 2018 года.</p>
+        </div>
+        <div class="footer__col">
+          <h4>Навигация</h4>
+          <a href="#services">Услуги</a>
+          <a href="#fleet">Автопарк</a>
+          <a href="#gallery">Галерея</a>
+          <a href="#reviews">Отзывы</a>
+        </div>
+        <div class="footer__col">
+          <h4>Клиентам</h4>
+          <a href="#faq">FAQ</a>
+          <a href="#contact">Контакты</a>
+        </div>
+        <div class="footer__col">
+          <h4>Связь</h4>
+          <a href="tel:+79233618099">+7 (923) 361-80-99</a>
+          <a href="#" data-messenger-open="telegram" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="#" data-messenger-open="max" target="_blank" rel="noopener noreferrer">MAX</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2026 Переезды под ключ. Все права защищены.</p>
+      </div>
+    </div>
+  </footer>
+
+  <div class="scroll-truck" id="scrollTruck" aria-hidden="true">
+    <div class="scroll-truck__body">🚛</div>
+    <div class="scroll-truck__road"></div>
+  </div>
+
+  <button type="button" class="scroll-top" id="scrollTop" aria-label="Наверх" hidden>↑</button>
+
+  <div class="messengers">
+    <a href="tel:+79233618099" class="messengers__btn messengers__btn--phone" aria-label="Позвонить">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" stroke="currentColor" stroke-width="2"/></svg>
+    </a>
+  </div>
+
+  <div class="modal" id="messengerModal" aria-hidden="true">
+    <div class="modal__box modal__box--messengers" role="dialog" aria-labelledby="messengerModalTitle" aria-modal="true">
+      <button type="button" class="modal__close" id="messengerModalClose" aria-label="Закрыть">×</button>
+      <h3 id="messengerModalTitle">Telegram</h3>
+      <p class="messenger-modal__desc">Как удобнее написать?</p>
+      <div class="messenger-modal__actions">
+        <button type="button" class="btn btn--primary btn--full" id="messengerAppBtn">Приложение</button>
+        <button type="button" class="btn btn--outline btn--full" id="messengerWebBtn">Веб-версия</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal" id="gameModal">
+    <div class="modal__box modal__box--game">
+      <button class="modal__close" id="gameClose" aria-label="Закрыть">×</button>
+      <h3>📦 Лови коробки!</h3>
+      <p class="game__hint">Кликай по падающим коробкам. 3 промаха — конец.</p>
+      <div class="game__hud">
+        <span>Очки: <strong id="gameScore">0</strong></span>
+        <span>Промахи: <strong id="gameMiss">0</strong>/3</span>
+        <span id="gameTimer">30</span>с
+      </div>
+      <div class="game__arena" id="gameArena"></div>
+      <button class="btn btn--primary btn--full" id="gameStart">Играть!</button>
+    </div>
+  </div>
+
+  <div class="modal" id="secretModal">
+    <div class="modal__box modal__box--secret">
+      <button class="modal__close" id="secretClose" aria-label="Закрыть">×</button>
+      <div class="secret__emoji">🎉</div>
+      <h3>Секрет найден!</h3>
+      <p>Вы нашли скрытый промокод. Назовите его при заказе:</p>
+      <div class="secret__code" id="secretCode">PEREEZD15</div>
+      <p class="secret__note">−15% на первый переезд</p>
+      <button class="btn btn--primary btn--full" id="secretCopy">Скопировать код</button>
+    </div>
+  </div>
+
+  <canvas class="confetti-canvas" id="confettiCanvas"></canvas>
+  <button class="game-btn" id="gameBtn" title="Мини-игра">🎮</button>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox__close" id="lightboxClose" aria-label="Закрыть">×</button>
+    <button class="lightbox__nav lightbox__nav--prev" id="lightboxPrev" aria-label="Назад">‹</button>
+    <div class="lightbox__content" id="lightboxContent"></div>
+    <button class="lightbox__nav lightbox__nav--next" id="lightboxNext" aria-label="Вперёд">›</button>
+    <p class="lightbox__caption" id="lightboxCaption"></p>
+  </div>
+
+  <script src="security.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
