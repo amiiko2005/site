@@ -1,0 +1,17 @@
+{
+  "items": [
+    { "id": "g1", "file": "images/gallery-1.jpg", "alt": "Наша работа" },
+    { "id": "g2", "file": "images/gallery-2.jpg", "alt": "Наша работа" },
+    { "id": "g3", "file": "images/gallery-3.jpg", "alt": "Наша работа" },
+    { "id": "g4", "file": "images/gallery-4.jpg", "alt": "Наша работа" },
+    { "id": "g5", "file": "images/gallery-5.jpg", "alt": "Наша работа" },
+    { "id": "g6", "file": "images/gallery-6.jpg", "alt": "Наша работа" },
+    { "id": "g7", "file": "images/gallery-7.jpg", "alt": "Наша работа" },
+    { "id": "g8", "file": "images/gallery-8.jpg", "alt": "Наша работа" },
+    { "id": "g9", "file": "images/gallery-9.jpg", "alt": "Наша работа" },
+    { "id": "g10", "file": "images/gallery-10.jpg", "alt": "Наша работа" },
+    { "id": "g11", "file": "images/gallery-11.jpg", "alt": "Наша работа" },
+    { "id": "g12", "file": "images/gallery-12.jpg", "alt": "Наша работа" },
+    { "id": "g13", "file": "images/gallery-13.jpg", "alt": "Наша работа" }
+  ]
+}

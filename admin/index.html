@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Админ-панель — Галерея</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="admin" id="adminApp">
+    <section class="admin-login" id="loginScreen">
+      <div class="admin-login__box">
+        <h1>Админ-панель</h1>
+        <p>Управление фотогалереей сайта</p>
+        <form id="loginForm">
+          <label for="adminPassword">Пароль</label>
+          <input type="password" id="adminPassword" name="password" required autocomplete="current-password" placeholder="Введите пароль">
+          <button type="submit" class="admin-btn admin-btn--primary">Войти</button>
+        </form>
+        <p class="admin-login__error" id="loginError" hidden></p>
+      </div>
+    </section>
+
+    <section class="admin-panel" id="adminPanel" hidden>
+      <header class="admin-header">
+        <div>
+          <h1>Фотогалерея</h1>
+          <p>Добавление и удаление фотографий</p>
+        </div>
+        <div class="admin-header__actions">
+          <a href="../index.html" class="admin-btn admin-btn--ghost" target="_blank" rel="noopener">Открыть сайт</a>
+          <button type="button" class="admin-btn admin-btn--ghost" id="logoutBtn">Выйти</button>
+        </div>
+      </header>
+
+      <section class="admin-upload">
+        <h2>Добавить фото</h2>
+        <form id="uploadForm" class="admin-upload__form">
+          <div class="admin-upload__row">
+            <input type="file" id="photoFile" name="photo" accept="image/jpeg,image/png,image/webp" required>
+            <input type="text" id="photoAlt" name="alt" placeholder="Подпись (необязательно)" maxlength="120">
+            <button type="submit" class="admin-btn admin-btn--primary">Загрузить</button>
+          </div>
+          <p class="admin-hint">Форматы: JPG, PNG, WEBP. Максимум 8 МБ.</p>
+        </form>
+        <p class="admin-message" id="uploadMessage" hidden></p>
+      </section>
+
+      <section class="admin-gallery">
+        <div class="admin-gallery__head">
+          <h2>Текущие фото</h2>
+          <span class="admin-gallery__count" id="galleryCount">0</span>
+        </div>
+        <div class="admin-gallery__grid" id="galleryGrid"></div>
+        <p class="admin-empty" id="galleryEmpty" hidden>Галерея пуста. Загрузите первое фото.</p>
+      </section>
+    </section>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

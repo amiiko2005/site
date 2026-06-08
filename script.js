@@ -7,24 +7,86 @@ const lightboxCaption = document.getElementById('lightboxCaption');
 const lightboxClose = document.getElementById('lightboxClose');
 const lightboxPrev = document.getElementById('lightboxPrev');
 const lightboxNext = document.getElementById('lightboxNext');
-const galleryItems = document.querySelectorAll('.gallery__item');
+const galleryTrack = document.getElementById('galleryTrack');
 const scrollProgress = document.getElementById('scrollProgress');
 const navLinks = document.querySelectorAll('.nav__link[data-section]');
 
-function buildGalleryImages() {
-  return Array.from(galleryItems).map(item => {
+let galleryItems = [];
+let galleryImages = [];
+let currentImageIndex = 0;
+
+function escapeHtml(value) {
+  return String(value)
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function buildGalleryImages(items = galleryItems) {
+  return Array.from(items).map((item) => {
     const img = item.querySelector('img.site-photo');
-    const caption = item.querySelector('.gallery-row__img')?.alt || item.querySelector('.gallery__overlay span:first-child')?.textContent || '';
-    const alt = img?.alt || caption;
-    const visual = img?.getAttribute('src')
-      ? `<img src="${img.src}" alt="${alt}" class="lightbox__img site-photo">`
+    const alt = img?.alt || 'Наша работа';
+    const src = img?.getAttribute('src') || '';
+    const visual = src
+      ? `<img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" class="lightbox__img site-photo">`
       : item.querySelector('.img-placeholder')?.outerHTML || '';
-    return { visual, alt, caption };
+    return { visual, alt, caption: alt };
   });
 }
 
-let galleryImages = buildGalleryImages();
-let currentImageIndex = 0;
+function createGalleryItem(item, index) {
+  const article = document.createElement('div');
+  article.className = 'gallery-row__item reveal gallery__item';
+  article.dataset.index = String(index);
+  article.innerHTML = `
+    <img src="${escapeHtml(item.file)}" alt="${escapeHtml(item.alt || 'Наша работа')}" class="gallery-row__img site-photo" loading="lazy">
+    <div class="img-placeholder img-placeholder--gallery-row"><span class="img-placeholder__mark">?</span></div>
+  `;
+  article.addEventListener('click', () => openLightbox(index));
+  return article;
+}
+
+function bindLightboxHandlers() {
+  galleryImages = buildGalleryImages();
+}
+
+async function fetchGalleryData() {
+  const sources = ['api/gallery.php', 'data/gallery.json'];
+
+  for (const source of sources) {
+    try {
+      const response = await fetch(source, { cache: 'no-store' });
+      if (!response.ok) continue;
+      const data = await response.json();
+      const items = data.gallery?.items || data.items;
+      if (Array.isArray(items)) return items;
+    } catch {
+      /* try next source */
+    }
+  }
+
+  return [];
+}
+
+async function initGallery() {
+  if (!galleryTrack) return;
+
+  const items = await fetchGalleryData();
+  galleryTrack.innerHTML = '';
+
+  items.forEach((item, index) => {
+    galleryTrack.appendChild(createGalleryItem(item, index));
+  });
+
+  galleryItems = [...galleryTrack.querySelectorAll('.gallery__item')];
+  bindLightboxHandlers();
+  initSitePhotos();
+
+  galleryItems.forEach((item) => {
+    revealObserver.observe(item);
+  });
+}
 
 /* Scroll */
 window.addEventListener('scroll', () => {
@@ -132,7 +194,6 @@ function showImage(dir) {
   if (lightboxCaption) lightboxCaption.textContent = galleryImages[currentImageIndex].caption;
 }
 
-galleryItems.forEach((item, i) => item.addEventListener('click', () => openLightbox(i)));
 if (lightboxClose) lightboxClose.addEventListener('click', closeLightbox);
 if (lightboxPrev) lightboxPrev.addEventListener('click', () => showImage(-1));
 if (lightboxNext) lightboxNext.addEventListener('click', () => showImage(1));
@@ -230,7 +291,6 @@ servicesNext?.addEventListener('click', () => {
 });
 
 /* Gallery slider */
-const galleryTrack = document.getElementById('galleryTrack');
 const galleryPrev = document.getElementById('galleryPrev');
 const galleryNext = document.getElementById('galleryNext');
 
@@ -939,4 +999,6 @@ if (heroMessengersBtn && heroMessengersMenu) {
     if (e.key === 'Escape') closeHeroMessengers();
   });
 }
+
+initGallery();
 
